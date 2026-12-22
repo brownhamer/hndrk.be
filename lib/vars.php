@@ -16,7 +16,7 @@ $hndrklinks = [
     'hndrk' => [
         'url'  => $HOME,
         'text' => 'hndrk.be',
-        'icon' => $PATH_TO_ROOT.'/images/favicon/favicon-16.png',
+        #'icon' => $PATH_TO_ROOT.'/images/favicon/favicon-16.png',
         'tag'  => 'Not Born Yet',
     ],
 
