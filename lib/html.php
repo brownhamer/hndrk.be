@@ -9,7 +9,7 @@ function startHtmlPage($ptr, $title, $line) {
     echo '<title>'.$title.$tagline.'</title>'."\n";
     echo '<link rel="stylesheet" type="text/css" href="'.$ptr.'/style/main.css">'."\n";
 	echo '<style type="text/css">'."\n";
-	echo 'body { background-image: url("'.$ptr.'/images/hndrk.be-background.png"); }'."\n";
+	echo 'body { background-image: url("'.$ptr.'/images/hndrk.png"); }'."\n";
 	echo '</style>'."\n";
 	#echo '<!-- ****** faviconit.com favicons ****** -->'."\n";
 	#echo '<link rel="shortcut icon" href="'.$ptr.'/favicon.ico">'."\n";
