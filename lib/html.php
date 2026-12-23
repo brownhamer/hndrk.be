@@ -12,6 +12,7 @@ function startHtmlPage($ptr, $title, $line) {
 	echo 'body { background-image: url("'.$ptr.'/images/hndrk.png"); }'."\n";
 	echo '</style>'."\n";
 	echo '<!-- ****** Start: Logolig favicons (https://github.com/nabbisen/logolig) ****** -->'."\n";
+	echo '<link rel="shortcut icon" href="./favicon.ico">'."\n";
 	echo '<link rel="icon" type="image/svg+xml" href="'.$ptr.'/images/logilig/favicon.svg">'."\n";
 	echo '<link rel="icon" href="'.$ptr.'/images/logilig/favicon.ico" sizes="any">'."\n";
 	echo '<link rel="icon" type="image/png" sizes="16x16" href="'.$ptr.'/images/logilig/favicon-16.png">'."\n";
