@@ -20,6 +20,10 @@ $hndrklinks = [
         'tag'  => 'Not Born Yet',
     ],
 
+    'alt0' => [
+        'url'  => 'https://alt0.nl/',
+        'text' => 'Alt0.nl',
+    ],
     'bob' => [
         'url'  => 'https://bunchofbunk.nl/',
         'text' => 'BunchOfBunk.nl',
